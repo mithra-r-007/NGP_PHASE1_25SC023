@@ -6,12 +6,23 @@ class Main {
     }
 }
 
-2.BY USING SCANNER
+2.BY USING SCANNER:
+  BY GETTING INT AS INPUT
 import java.util.*;
 class Main{
     public static void main(String[]args){
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
         System.out.println(a%10);
+    }
+}
+
+2(a). BY GETTING FLOAT AS INPUT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        float a = sc.nextFloat();
+        System.out.println("The given float number is : "+a);
     }
 }
