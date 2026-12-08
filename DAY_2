@@ -37,3 +37,12 @@ class Main{
     }
 }
 
+3. FOR GETTING CHAR INPUT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char a = sc.next().charAt(0);
+        System.out.print(a);
+    }
+}
