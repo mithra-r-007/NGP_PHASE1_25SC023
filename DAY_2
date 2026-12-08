@@ -26,3 +26,13 @@ class Main{
         System.out.println("The given float number is : "+a);
     }
 }
+
+2(b). FOR GETTING 2 DECIMAL POINTS AS OUTPUT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        float a = sc.nextFloat();
+        System.out.printf("%.2f",a);
+    }
+}
