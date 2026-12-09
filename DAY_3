@@ -84,3 +84,17 @@ class Main{
         System.out.print(i + " ");
     }
 }
+
+5.FIND FACTORS OF NUMBERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int s = sc.nextInt();
+        int i;
+        for (i=1;i<=s;i++)
+        if(s%i==0){
+            System.out.println(i);
+        }
+    }
+}
