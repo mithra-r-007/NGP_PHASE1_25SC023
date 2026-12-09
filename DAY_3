@@ -127,3 +127,17 @@ class Main{
         
     }
 }
+
+7.MULTIPLICATION TABLE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int s = sc.nextInt();
+        int n = sc.nextInt();
+        int i;
+        for (i=1;i<=s;i++)
+        System.out.println(i +" * "+ n + " = " + i*n);
+        
+    }
+}
