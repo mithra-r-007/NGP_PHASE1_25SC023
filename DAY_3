@@ -213,3 +213,25 @@ class Main{
         
     }
 }
+
+12.OCCURENCE OF NUMBERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int s = sc.nextInt();
+        int count = 0 ;
+        int d = 0;
+        while (n!=0){
+            d=n%10;
+            if(d==s){
+                count++;
+            }
+            n = n/10;
+            
+        }
+        System.out.println(count);
+        
+    }
+}
