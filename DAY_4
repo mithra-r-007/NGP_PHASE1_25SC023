@@ -94,6 +94,7 @@ class Main{
 }
 
 ******PATTERNS******(REFER JAVA NOTE)
+STAR BASED:
 BASE 1 ->55555  (col<n)
 BASE 2 -> 12345   (col<=row)
 BASE 3 -> 54321    (col<n-row)
