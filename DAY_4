@@ -92,3 +92,25 @@ class Main{
         }
     }
 }
+
+******PATTERNS******(REFER JAVA NOTE)
+BASE 1 ->55555  (col<n)
+BASE 2 -> 12345   (col<=row)
+BASE 3 -> 54321    (col<n-row)
+BASE 4 -> 1357      (col<2*row-1)
+
+1. COMBINATION OF BASE 3 ANS BASE 1
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println()){
+            for(col=0;col<n-row-1;col++)
+            System.out.print(" ");
+            for(col=0;col<n;col++)
+            System.out.print("*");
+        }
+    }
+}
