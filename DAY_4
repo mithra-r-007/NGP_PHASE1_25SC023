@@ -337,6 +337,21 @@ class Main{
 16 17 18 19 20 
 21 22 23 24 25 
 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n =sc.nextInt();
+        int col,row;
+        int c = 1;
+        for(row=0;row<=n-1;row++,System.out.println()){
+            for(col=0;col<=4;col++)
+            System.out.print(c++ + " ");
+            
+    }    }
+}
+
+
 1
 22
 333
