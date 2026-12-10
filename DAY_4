@@ -345,7 +345,7 @@ class Main{
         int col,row;
         int c = 1;
         for(row=0;row<=n-1;row++,System.out.println()){
-            for(col=0;col<=4;col++)
+            for(col=0;col<n;col++)
             System.out.print(c++ + " ");
             
     }    }
