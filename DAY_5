@@ -160,3 +160,18 @@ class Main{
         System.out.println("Odd Count: "+d);
     }
 } 
+
+4. SWAPPINF OF 2 VARIABLE WITHOUT USING TEMP VARIABLEANS ARTHEMETIC OPERATOR
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        a = a^b;
+        b = a^b;
+        a = a^b;
+        System.out.print(a + " ");
+        System.out.print(b + " ");
+    }
+} 
