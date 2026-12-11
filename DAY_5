@@ -175,3 +175,18 @@ class Main{
         System.out.print(b + " ");
     }
 } 
+
+5.SWAPPING OF VARIABLES USING TEMP 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+         int temp = a;
+        a=b;
+        b=temp;
+        System.out.print(a + " ");
+        System.out.print(b + " ");
+    }
+} 
