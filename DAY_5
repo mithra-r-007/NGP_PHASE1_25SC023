@@ -286,3 +286,25 @@ class Main{
         
     }
 } 
+
+11. SWAP THE CONSECUTIVE NUMBER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        int i;
+        for(i=0;i<n;i++){
+        arr[i] = sc.nextInt();
+        }
+        int s =0,e = s+1,temp = 0;
+        while(e!=n-1){
+            arr[s] = temp;
+            arr[s] = arr[e];
+            arr[e] = temp;
+            s+=2;
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
