@@ -220,3 +220,25 @@ class Main{
         System.out.print(b + " ");
     }
 } 
+
+8.*** THE NUMBER SHOULD BE DIVIDED BY 3 AND THE NO. SHOULD BE EVEN , PRINT THE AVERAGE OF THE NUMBER****
+INTERVIEW BASED QUESTION;
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        int c=0,s=0;
+        float avg;
+        for(int i=0;i<n;i++){
+        arr[i] = sc.nextInt();
+        if(arr[i]%3==0 && arr[i]%2==0){
+        c++;
+        s = s+arr[i];
+        }}
+         avg = (float)s/c;
+        System.out.printf("%.2f",avg);
+    }
+} 
