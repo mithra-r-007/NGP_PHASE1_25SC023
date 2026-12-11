@@ -161,7 +161,7 @@ class Main{
     }
 } 
 
-4. SWAPPINF OF 2 VARIABLE WITHOUT USING TEMP VARIABLEANS ARTHEMETIC OPERATOR
+4. SWAPPINF OF 2 VARIABLE WITHOUT USING TEMP VARIABLEANS ARTHIMETIC OPERATOR
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -186,6 +186,21 @@ class Main{
          int temp = a;
         a=b;
         b=temp;
+        System.out.print(a + " ");
+        System.out.print(b + " ");
+    }
+} 
+
+6. SWAPPING USING ARTHIMETIC OPERATOR
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        a = a+b;
+        b = a-b;
+        a = a-b;
         System.out.print(a + " ");
         System.out.print(b + " ");
     }
