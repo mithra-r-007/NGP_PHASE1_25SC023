@@ -139,3 +139,22 @@ class Main{
             
     }
 }
+
+10. REVERSE A STRING WORD BY WORD
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine();
+            String res ="";
+            String b [] = s.split(" ");
+            for(String w:b){
+                String rev = "";
+                for(char ch : w.toCharArray())
+                    rev = ch+rev;
+                    res = res + rev +" ";
+                
+            }
+            System.out.print(res.trim());
+    }
+}
