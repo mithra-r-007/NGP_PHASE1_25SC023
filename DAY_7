@@ -1,1 +1,14 @@
-
+1. PRINT THE LENGTH OF THE STRING WITHOUT USING THE BUILT-IN METHODS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine();
+            int c=0;
+            for(char ch : s.toCharArray())
+            c++;
+            System.out.print(c);
+            
+        
+    }
+}
