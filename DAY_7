@@ -61,3 +61,19 @@ class Main{
         
     }
 }
+
+5.TOGGLE THE STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine();
+            for(char ch : s.toCharArray()){
+                if(ch<=90)
+                ch=(char)(ch+32);
+                else
+                ch = (char)(ch-32);
+                System.out.print(ch);
+            }
+    }
+}
