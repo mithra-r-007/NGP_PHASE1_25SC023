@@ -69,10 +69,12 @@ class Main{
         Scanner sc = new Scanner(System.in);
             String s = sc.nextLine();
             for(char ch : s.toCharArray()){
-                if(ch<=90)
+                if(ch<='Z' && ch>='A')
                 ch=(char)(ch+32);
-                else
+                else if(ch>='a' && ch<='z')
                 ch = (char)(ch-32);
+                else
+                System.out.print(ch);
                 System.out.print(ch);
             }
     }
