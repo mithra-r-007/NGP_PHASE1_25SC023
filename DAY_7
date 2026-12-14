@@ -7,9 +7,7 @@ class Main{
             int c=0;
             for(char ch : s.toCharArray())
             c++;
-            System.out.print(c);
-            
-        
+            System.out.print(c);  
     }
 }
 
