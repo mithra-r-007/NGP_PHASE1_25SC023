@@ -12,3 +12,20 @@ class Main{
         
     }
 }
+
+2. COUNT THE NO.OF WORDS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine().trim();
+            int w=0;
+            for(char ch : s.toCharArray()){
+                if(ch == ' ')
+                w++;
+            }
+            System.out.print("No of words : " + (w+1));
+            
+        
+    }
+}
