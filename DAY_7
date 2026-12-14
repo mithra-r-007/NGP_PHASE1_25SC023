@@ -122,3 +122,20 @@ class Main{
             }
     }
 }
+
+9.PALINDROME
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine();
+            String rev = "";
+            for(char ch : s.toCharArray())
+            rev = ch+rev;
+            if(rev.equals(s))
+            System.out.print(s + " is a palindrome");
+            else
+            System.out.print(s +" is not a palindrome");
+            
+    }
+}
