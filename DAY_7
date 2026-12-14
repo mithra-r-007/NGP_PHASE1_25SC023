@@ -158,3 +158,18 @@ class Main{
             System.out.print(res.trim());
     }
 }
+
+11. APPEND USING STRINGBUILDER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine();
+            String a = sc.nextLine();
+            StringBuilder sb = new StringBuilder(s);
+            sb.append(a);
+            System.out.print(sb);
+            
+            
+    }
+}
