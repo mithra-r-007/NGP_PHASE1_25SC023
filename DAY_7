@@ -46,3 +46,18 @@ class Main{
         
     }
 }
+
+4.CONVERT UPPERCASE TO LOWERCASE WITHOUT BULIT-IN FUNCTION
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+            String s = sc.nextLine();
+            for(char ch : s.toCharArray()){
+            ch=(char)(ch+32);
+            System.out.print(ch);
+            }   
+            
+        
+    }
+}
