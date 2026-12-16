@@ -98,3 +98,26 @@ class Main{
         obj.simpleInterest();
     }
 }
+
+6.PERFECT SQUARE
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int x=0;
+        for(int i=0;i<=n/2;i++){
+            if(i*i==n){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not  a Perfect Square");
+        }
+    public static void main (String[] args) {
+        Main obj = new Main();
+        obj.ps();
+    }
+}
