@@ -78,10 +78,10 @@ class Main{
 5.CALCULATE SIMPLE INTEREST 
 import java.util.*;
 class Main{
-    int prin;
-    int rate;
-    int time;
-    Main(int p, int r, int t){
+    double prin;
+    double rate;
+    double time;
+    Main(double p, double r, double t){
         this.prin =p;
         this.rate = r;
         this.time = t;
@@ -91,10 +91,10 @@ class Main{
     }
     public static void main (String[] args) {
         Scanner sc = new Scanner(System.in);
-        int p = sc.nextInt();
-        int r = sc.nextInt();
-        int t = sc.nextInt();
-        Main obj = new Main(p,r,t);
+        double p = sc.nextInt();
+        double r = sc.nextInt();
+        double t = sc.nextInt();
+        Main obj = new Main (p,r,t);
         obj.simpleInterest();
     }
 }
