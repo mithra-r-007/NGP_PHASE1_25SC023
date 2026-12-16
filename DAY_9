@@ -53,3 +53,24 @@ class Main{
         obj.display();   
     }
 }
+
+4.FIND THE AREA OF THE RECTANGLE USING CONSTRUCTOR
+import java.util.*;
+class Main{
+    int len;
+    int  brth;
+    Main(int l, int b){
+        this.len =l;
+        this.brth = b;
+    }
+    void display(){
+        System.out.print(len*brth);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int l = sc.nextInt();
+        int b = sc.nextInt();
+        Main obj = new Main(l,b);
+        obj.display();   
+    }
+}
