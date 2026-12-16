@@ -28,3 +28,28 @@ class Main{
         Main obj = new Main(r,n); 
     }
 }
+
+3.COPY CONSTRUCTOR
+import java.util.*;
+class Main{
+    int rollnum;
+    String name;
+    Main(int r, String n){
+        this.rollnum =r;
+        this.name = n;
+    }
+    Main(Main obj){
+        obj.rollnum = 18;
+    }
+    void display(){
+        System.out.print(rollnum +" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r = sc.nextInt();
+        String n = sc.nextLine();
+        Main obj = new Main(r,n);
+        Main obj1 = new Main(obj);
+        obj.display();   
+    }
+}
