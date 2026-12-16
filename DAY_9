@@ -1,1 +1,12 @@
-
+DEFAULT CONSTRUCTOR
+class Main{
+    int rollnum;
+    String name;
+    Main(){
+        System.out.print(rollnum + " " +name);
+    }
+    public static void main (String[] args) {
+        Main obj = new Main();
+        
+    }
+}
