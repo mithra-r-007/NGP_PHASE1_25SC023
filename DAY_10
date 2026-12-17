@@ -88,3 +88,48 @@ class Main{
         obj.gen31(); 
     }
 }
+
+4.HYBRID INHERITANCE
+
+import java.util.*;
+class Grandfather {
+	void gen1() {
+		System.out.println("    -> Silver");
+	}
+}
+class Father extends Grandfather {
+	void gen2() {
+		System.out.println("    -> Gold");
+	}
+}
+class Son extends Father {
+	void gen31() {
+		System.out.println("    -> Diamond");
+	}
+}
+class Mother extends Father {
+	void gen21() {
+		System.out.println("    -> Money");
+	}
+}
+class Main {
+	public static void main (String[] args) {
+		System.out.println("  ----Hybrid Inheritance----  ");
+		System.out.println(" Grandfather Properties :");
+		Grandfather g = new Grandfather();
+		g.gen1();
+		System.out.println(" Father Properties : ");
+		Father f = new Father();
+		f.gen1();
+		f.gen2();
+		System.out.println(" Mother  Properties : ");
+		Mother m = new Mother();
+		m.gen2();
+		m.gen21();
+		System.out.println(" Son Properties : ");
+		Son obj = new Son();
+		obj.gen1();
+		obj.gen2();
+		obj.gen31();
+	}
+}
