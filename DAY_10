@@ -133,3 +133,68 @@ class Main {
 		obj.gen31();
 	}
 }
+
+5. FINAL KEYWORD IN METHOD
+
+class Grandfah{
+    void gen1()
+    {
+        System.out.println("NARAYANASWAMY");
+    }
+}
+  class Fah extends Grandfah{
+    final void gen2()
+    {
+        System.out.println("SUBRAMANIAN");
+    }
+}
+class Son extends Fah{
+    void gen3()
+    {
+        System.out.println("Fahh fahh funk");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("SON PROPERTIES");
+        Son s=new Son();
+        s.gen1();
+        s.gen3();
+        System.out.println("FATHER PROPERTIES");
+        Fah f=new Fah();
+        f.gen1();
+    }
+}
+
+
+6. FINAL KEYWORD IN CLASS
+
+class Grandfah{
+    void gen1()
+    {
+        System.out.println("NARAYANASWAMY");
+    }
+}
+ final class Fah extends Grandfah{
+     void gen2()
+    {
+        System.out.println("SUBRAMANIAN");
+    }
+}
+class Son extends Fah{
+    void gen3()
+    {
+        System.out.println("Fahh fahh funk");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("SON PROPERTIES");
+        Son s=new Son();
+        s.gen1();
+        s.gen3();
+        System.out.println("FATHER PROPERTIES");
+        Fah f=new Fah();
+        f.gen1();
+    }
+}
