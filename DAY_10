@@ -18,3 +18,38 @@ class Main{
         obj.gen2();
     }
 }
+2.MULTI-LEVEL INHERITENCE
+
+import java.util.*;
+class Grandfather{
+    void gen1(){
+    System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("----Multilevel Inheritance----");
+        System.out.println("Son Properties : ");
+        Son obj = new Son();
+        obj.gen1();
+        obj.gen2();
+        obj.gen3();
+        System.out.println("Father Properties : ");
+        Father f = new Father();
+        f.gen1();
+        f.gen2();
+        System.out.println("Grandfather Properties : ");
+        Grandfather g = new Grandfather();
+        g.gen1();
+    }
+}
