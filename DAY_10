@@ -199,3 +199,29 @@ class Main{
     }
 }
 
+7. USING SUPER KEYWORD
+
+import java.util.*;
+class A {
+	int a=10;
+	A() {
+		System.out.println("SUPER CLASS CONSTRUCTOR");
+	}
+}
+class B extends A {
+	int a =15;
+	B() {
+		super();
+		System.out.println("SUB CLASS CONSTRUCTOR");
+	}
+void display() {
+    System.out.println("sub class display method : ");
+	System.out.println("Super variable : " + super.a);
+}
+}
+class Main {
+	public static void main (String[] args) {
+		B obj = new B();
+		obj.display();
+	}
+}
