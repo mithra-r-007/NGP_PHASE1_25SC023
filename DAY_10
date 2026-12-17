@@ -198,3 +198,4 @@ class Main{
         f.gen1();
     }
 }
+
