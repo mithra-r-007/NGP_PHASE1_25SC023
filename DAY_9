@@ -99,7 +99,7 @@ class Main{
     }
 }
 
-6.PERFECT SQUARE
+6.PERFECT SQUARE(1ST TYPE)
 import java.util.*;
 class Main{
     void ps(){
@@ -122,11 +122,10 @@ class Main{
     }
 }
 
-7.perfect cube
+7.PERFECT CUBE(2ND TYPE)
 
 import java.util.*;
 class Main {
-
     void ps(int n) {
         int x = 0;
         for (int i = 0; i <= n / 2; i++) {
@@ -136,17 +135,87 @@ class Main {
                 break;
             }
         }
-
         if (x == 0)
             System.out.print("Not a Perfect cube");
     }
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
         int n = sc.nextInt();
-
         Main obj = new Main();
         obj.ps(n);
+    }
+}
+
+8.HARSHAD NUMBER (4TH TYPE)
+
+import java.util.*;
+public class Main {
+    int checkHarshad(int n) {
+        int temp = n;
+        int sum = 0;
+        while (temp > 0) {
+            int rem = temp % 10;
+            sum = sum + rem;
+            temp = temp / 10;
+        }
+        if (n % sum == 0) {
+            return 1;
+        } else {
+            return 0;
+        }
+    }
+    public static void main(String[] args) {
+        Main obj = new Main();
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+        int result = obj.checkHarshad(n);
+        if (result == 1) {
+            System.out.println("Harshad Number");
+        } else {
+            System.out.println("Not a Harshad Number");
+        }
+    }
+}
+
+9.ADAM NUMBER(3RD - TYPE)
+
+import java.util.*;
+public class Main {
+    int checkAdam() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+        int temp = n
+        int rev = 0;
+        // Reverse the number
+        while (temp > 0) {
+            int rem = temp % 10;
+            rev = rev * 10 + rem;
+            temp = temp / 10;
+        }
+        int square1 = n * n;
+        int square2 = rev * rev;
+        int revSquare = 0;
+        // Reverse the square
+        while (square1 > 0) {
+            int rem = square1 % 10;
+            revSquare = revSquare * 10 + rem;
+            square1 = square1 / 10;
+        }
+        if (revSquare == square2) {
+            return 1;
+        } else {
+            return 0;
+        }
+    }
+    public static void main(String[] args) {
+        Main obj = new Main();
+        int result = obj.checkAdam();
+        if (result == 1) {
+            System.out.println("Adam Number");
+        } else {
+            System.out.println("Not an Adam Number");
+        }
     }
 }
