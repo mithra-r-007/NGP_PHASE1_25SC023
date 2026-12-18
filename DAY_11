@@ -256,3 +256,26 @@ class Main{
 }
 -------------------------------------------------------------END OF TASK------------------------------------------------------------------------------------
  
+5. ABSTRACT KEYWORD
+import java.util.*;
+ abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start(){
+        System.out.println("Car na adhu BMW dhaan");
+    }
+}
+class Bike extends Vehicle{
+    void start(){
+        System.out.println("Bike na adhu GT650 dhaan");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Car c =new Car();
+        c.start();
+        Bike b = new Bike();
+        b.start();
+    }
+}
