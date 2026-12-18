@@ -279,3 +279,28 @@ class Main{
         b.start();
     }
 }
+
+6.INTERFACE
+
+import java.util.*;
+interface Camera{
+    void photo();
+}
+interface Music{
+    void songs();
+}
+class Iphone implements Camera,Music{
+    public void photo(){
+        System.out.println("PERFECT PHONE FOR QUALITY PHOTOS");
+    }
+    public void songs(){
+        System.out.println("Apple Music for songs ");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Iphone i = new Iphone();
+        i.photo();
+        i.songs();
+    }
+}
