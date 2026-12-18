@@ -184,4 +184,75 @@ class Main{
     }
 }
 
+----------------------------------------------------------TASK PROGRAM-----------------------------------------------------------------------------------
+
+A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+
+import java.util.*;
+class Shape{
+          void  CalculateArea(){
+            System.out.println("Calculate Area of shapes ");
+    }
+    
+}
+class Circle extends Shape{
+     void CalculateArea(float radius){
+        System.out.println("Area of the Circle: "+(3.14*(radius*radius)));
+    }
+}
+class Triangle extends Shape{
+     void CalculateArea(float base , float height){
+        System.out.println("Area of the Triangle: "+(0.5*(base*height)));
+    }
+}
+class Rectangle extends Shape{
+     void CalculateArea(float length,float breath, float height){
+        System.out.println("Area of the Circle: "+(length*breath*height));
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc= new Scanner (System.in);
+        
+        System.out.println("Enter the radius: ");
+        float radius = sc.nextFloat();
+        System.out.println("Enter the base:");
+        float base = sc.nextFloat();
+        System.out.println("Enter the height: ");
+        float height = sc.nextFloat();
+        System.out.println(" Enter the length: ");
+        float length = sc.nextFloat();
+        System.out.println(" Enter the breath: ");
+        float breath = sc.nextFloat();
+        System.out.println(" Enter the height: ");
+        height = sc.nextFloat();
+        Shape c = new Circle();
+        c.CalculateArea(radius);
+        Shape t = new Triangle();
+        t.CalculateArea(base,height);
+        Shape r = new Rectangle();
+        r.CalculateArea(length,breath,height);
+       
+    }
+}
+-------------------------------------------------------------END OF TASK------------------------------------------------------------------------------------
  
