@@ -17,7 +17,29 @@ class Main{
         Main m =new Main();
         m.add(a,b);
         m.add(a,b,c);
-        
+    }
+}
+
+2. DIFF TYPES OF PARAMETER
+
+//different types of parameters
+import java.util.*;
+class Main{
+    void display(int a, float b){
+        System.out.println(a + " "+b); 
+    }
+    void display(double c, char d){
+        System.out.println(c+" "+d);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        float b = sc.nextFloat();
+        double c = sc.nextDouble();
+        char d = sc.next().charAt(0);
+        Main m =new Main();
+        m.display(a,b);
+        m.display(c,d);  
     }
 }
  
