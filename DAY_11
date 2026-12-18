@@ -43,3 +43,24 @@ class Main{
     }
 }
  
+3.DIFF ORDER OF PARAMETERS
+
+//different order of parameters
+import java.util.*;
+class Main{
+    void display(int a, char b){
+        System.out.println(a + " "+b); 
+    }
+    void display(char a, int b){
+        System.out.println(a+" "+b);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        char b = sc.next().charAt(0);
+        Main m =new Main();
+        m.display(a,b);
+        m.display(b,a); 
+    }
+}
+ 
