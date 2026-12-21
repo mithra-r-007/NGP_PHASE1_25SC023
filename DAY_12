@@ -195,3 +195,18 @@ class Main{
     }
 
 }
+
+11.ADD AT THE LAST
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj = new LinkedList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        obj.addLast(40);  //adds element at last;
+        System.out.println(obj); 
+    }
+}
