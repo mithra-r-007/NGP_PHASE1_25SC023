@@ -304,3 +304,23 @@ class Main{
         
     }
 }
+
+18.CLEAR,ISEMPTY OPERATIONS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj = new LinkedList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        obj.add(40);
+        obj.add(50);
+        System.out.println(obj);
+        System.out.println(obj.contains(30)); //check whether the element exits or not
+        System.out.println(obj.size()); // prints the size pf list
+        obj.clear(); //delete all elements
+        System.out.println(obj.isEmpty()); //check whether the list is empty or not;
+        
+    }
+}
