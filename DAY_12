@@ -134,3 +134,34 @@ class Main{
         System.out.println(obj.isEmpty()); // check wheather the list is empty
     }
 }
+
+8.FIRST AND LAST INDEX OF ARRAY
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList  obj = new ArrayList();
+        Scanner sc =  new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i =0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove(1); //remove first index 
+        System.out.println(obj);
+        obj.add(1,50); //add 50 in 1st Index position
+        System.out.println(obj);
+        System.out.println(obj.get(3));  //prints the 3rd index value
+        obj.set(4,750); // replace the value in the 4th index
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(50)); //removes by value not index
+        System.out.println(obj);
+        System.out.println(obj.size());  //prints the size
+        System.out.println(obj.contains(10)); // check wheather the value is present in list
+        System.out.println(obj);
+        System.out.println(obj.isEmpty()); // check wheather the list is empty
+        obj.set(1,40);
+        System.out.println(obj);
+        System.out.println(obj.indexOf(40)); // prints the first index of occurence
+        System.out.println(obj.lastIndexOf(40)); //prints the last index occurence   
+    }
+    }
