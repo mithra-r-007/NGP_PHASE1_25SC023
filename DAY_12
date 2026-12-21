@@ -263,7 +263,24 @@ class Main{
         obj.add(20);
         obj.add(30);
         System.out.println(obj);
-        System.out.println(obj.set(2,40)); //Replace the value of the specified Index
+        obj.set(2,40); //Replace the value of the specified Index
+        System.out.println(obj);
+    }
+}
+
+16. REMOVE OPERATION
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj = new LinkedList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        obj.add(40);
+        obj.add(50);
+        System.out.println(obj);
+        obj.remove(2);
         System.out.println(obj);
     }
 }
