@@ -511,3 +511,19 @@ class Main{
         System.out.println(st);
     }
 }
+
+22. POP ELEMENT
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Stack <Integer> st = new Stack<>();
+        Scanner sc= new Scanner (System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        st.push(sc.nextInt());
+        System.out.println(st);
+        st.pop(); // remove the top element
+        System.out.println(st);
+    }
+}
