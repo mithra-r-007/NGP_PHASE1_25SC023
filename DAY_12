@@ -557,3 +557,19 @@ class Main{
         System.out.println(st.search(10)); // search the element 
     }
 }
+
+25.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Stack <Integer> st = new Stack<>();
+        Scanner sc= new Scanner (System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        st.push(sc.nextInt());
+        System.out.println(st);
+        st.add(40);
+        System.out.println(st); 
+        System.out.println(st.get(1));  
+    }
+}
