@@ -523,7 +523,22 @@ class Main{
         for(int i=0;i<n;i++)
         st.push(sc.nextInt());
         System.out.println(st);
-        st.pop(); // remove the top element
+         // remove the top element
+        System.out.println(st.pop());
+    }
+}
+
+23.PEEK OPERATION
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Stack <Integer> st = new Stack<>();
+        Scanner sc= new Scanner (System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        st.push(sc.nextInt());
         System.out.println(st);
+         //  Returns the top element without removing it.
+        System.out.println(st.peek()); 
     }
 }
