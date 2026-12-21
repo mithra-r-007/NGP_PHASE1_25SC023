@@ -42,3 +42,22 @@ class Main{
         System.out.println(obj);
     }
 }
+
+4.ACCESS DATA IN ARRAYLIST
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList  obj = new ArrayList();
+        Scanner sc =  new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i =0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove(1);         //remove first index 
+        System.out.println(obj);
+        obj.add(1,50);         //add 50 in 1st Index position
+        System.out.println(obj);
+        System.out.println(obj.get(3));    //prints the 3rd index value
+    }
+}
