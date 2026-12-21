@@ -61,3 +61,24 @@ class Main{
         System.out.println(obj.get(3));    //prints the 3rd index value
     }
 }
+
+5.REPLACE VALUE
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList  obj = new ArrayList();
+        Scanner sc =  new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i =0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove(1);                 //remove first index 
+        System.out.println(obj);
+        obj.add(1,50);                //add 50 in 1st Index position
+        System.out.println(obj);
+        System.out.println(obj.get(3));  //prints the 3rd index value
+        obj.set(4,750);                  // replace the value in the 4th index
+        System.out.println(obj);
+    }
+}
