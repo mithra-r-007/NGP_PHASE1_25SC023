@@ -224,3 +224,17 @@ class Main{
         System.out.println(obj.get(1)); //prints the value of specified index
     }
 }
+
+13. PRINT THE FIRST ELEMENT
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj = new LinkedList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+        System.out.println(obj);
+        System.out.println(obj.getFirst()); //returns the first element
+    }
+}
