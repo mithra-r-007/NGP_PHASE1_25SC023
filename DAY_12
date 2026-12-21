@@ -373,6 +373,86 @@ class Main{
         
     }
 }
+2.Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills.
+The application should collect the prices 
+of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount Discount
+Below ₹1,000        No discount
+₹1,000 – ₹2,999          10%
+₹3,000 – ₹4,999          15%
+₹5,000 and above  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+
+Expected Output
+Product Prices:
+
+500
+1200
+800
+1500
+1000
+
+Total Amount: Rs. 5000
+
+Discount: 20%
+
+Discount Amount: Rs. 1000
+
+Final Bill Amount: Rs. 4000
+
+PROGRAM:
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList <Integer> obj = new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        System.out.println("Enter "+n+" product price: ");
+        for(int i =0;i<n;i++)
+        obj.add(sc.nextInt());
+        int sum=0;
+        for(int price:obj){
+            System.out.println();
+            System.out.println(price+" ");
+            System.out.println();
+            sum = sum+price;
+        }
+        System.out.println("Total Price : "+sum);
+        double d = 0;
+        if(sum<1000){
+            System.out.println("Discount : No Discount");
+            System.out.println("Final Bill : " +sum);
+        } else if(1000>=sum && sum<=2999){
+            System.out.println("Discount : 10%");
+            d = sum*0.10;
+            System.out.println("Discount Amount : "+d);
+            System.out.println("Final Amount : "+(sum-d));
+        } else if (3000>=sum && sum<=4999){
+            System.out.println("Discount : 15%");
+             d = sum*0.15;
+            System.out.println("Discount Amount : "+d);
+            System.out.println("Final Amount : "+(sum-d));
+        } else if(sum>=5000){
+            System.out.println("Discount : 20%");
+            d = sum*0.20;
+            System.out.println("Final Bill : "+d);
+            System.out.println("Final Amount : "+(sum-d));
+        }
+    }
+}
 -----------------------------------------------------------------------END OF TASK-------------------------------------------------------------------------
 
 
