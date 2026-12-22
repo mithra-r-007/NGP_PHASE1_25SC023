@@ -458,7 +458,7 @@ class Main{
     }
 }
 
-3.POLL
+3.POLL,CLEAR
 
 import java.util.*;
 class Main{
@@ -469,5 +469,18 @@ class Main{
         q.add(40);
         q.clear();
         System.out.println(q.poll()); //Removes and returns the first element. Returns null if the queue is empty.
+    }
+}
+
+4.ELEMENT
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Queue <Integer> q = new LinkedList<>();
+        q.add(20);
+        q.add(30);
+        q.add(40);
+        System.out.println(q.element());  //Returns the first element without removing it. Throws an exception if the queue is empty.
     }
 }
