@@ -91,3 +91,22 @@ class Main{
         System.out.println(hs); // remove the hs1 element present in hs 
     }
 }
+
+6.COMMON ELEMENTS
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc  = new Scanner (System.in);
+        HashSet <Integer> hs = new HashSet<>();
+        hs.add(3);
+        hs.add(23);
+        hs.add(33);
+        hs.add(43);
+        HashSet <Integer> hs1 = new HashSet<>();
+        hs1.add(3);
+        hs1.add(33);
+        hs.retainAll(hs1);  //prints the common elements
+        System.out.println(hs); 
+    }
+}
