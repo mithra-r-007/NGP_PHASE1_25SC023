@@ -356,3 +356,91 @@ class Main{
         System.out.println(ts.subSet(10, 30)); //Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default.
     }   
 }
+-----------------------------------------------QUEUE--------------------------------------
+1. add()
+Inserts an element into the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+
+2. offer()
+Inserts an element into the queue. Returns true if the insertion is successful.
+Queue<Integer> q = new LinkedList<>();
+q.offer(10);
+q.offer(20);
+q.offer(30);
+
+3. remove()
+Removes and returns the first element from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.remove();
+
+4. poll()
+Removes and returns the first element. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.poll();
+
+5. element()
+Returns the first element without removing it. Throws an exception if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.element();
+
+6. peek()
+Returns the first element without removing it. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.peek();
+
+7. size()
+Returns the total number of elements present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.size();
+
+8. isEmpty()
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.isEmpty();
+
+9. contains()
+Checks whether the specified element is present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.contains(20);
+
+10. clear()
+Removes all elements from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.clear();
+
+
+
+
+1. ADD 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Queue <Integer> q = new LinkedList<>();
+        q.add(20);
+        q.add(30);
+        q.add(40);
+        System.out.println(q);
+         System.out.println(q.offer(50)); //Inserts an element into the queue. Returns true if the insertion is successful.  
+    }     
+}
