@@ -110,3 +110,19 @@ class Main{
         System.out.println(hs); 
     }
 }
+
+7.ITERATOR
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc  = new Scanner (System.in);
+        HashSet <Integer> hs = new HashSet<>();
+        hs.add(3);
+        hs.add(23);
+        hs.add(33);
+        hs.add(43);
+        Iterator<Integer> it = hs.iterator(); //Returns an iterator to traverse the elements present in the HashSet.
+        System.out.println(it); 
+    }
+}
