@@ -265,3 +265,94 @@ class Main{
         System.out.println(ts);
     }
 }
+
+14.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        TreeSet <Integer> ts = new TreeSet<>();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.add(40);
+        ts.add(50);
+        TreeSet <Integer> ts1 = new TreeSet<>();
+        ts1.add(60);
+        ts1.add(40);
+        ts1.add(50);
+        ts1.add(80);
+        ts.retainAll(ts1);
+        System.out.println(ts);
+    }
+}
+15.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        TreeSet <Integer> ts = new TreeSet<>();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.add(40);
+        ts.add(50);
+        TreeSet <Integer> ts1 = new TreeSet<>();
+        ts1.add(60);
+        ts1.add(40);
+        ts1.add(50);
+        ts1.add(80);
+        ts.retainAll(ts1);
+        System.out.println(ts);
+        Iterator<Integer> it = ts.iterator();
+        System.out.println(it); 
+    }
+}
+16.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        TreeSet <Integer> ts = new TreeSet<>();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.add(40);
+        ts.add(50);
+        System.out.println(ts.first()); //first smallet element 
+        System.out.println(ts.last()); //last largest element
+        System.out.println(ts.higher(20)); //Returns the smallest element strictly greater than the specified element.
+        System.out.println(ts.lower(30));  //Returns the largest element strictly smaller than the specified element. 
+        System.out.println(ts.ceiling(40)); //Returns the smallest element greater than or equal to the specified element.
+        System.out.println(ts.floor(50)); //Returns the largest element smaller than or equal to the specified element.
+        
+    }   
+}
+
+17.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        TreeSet <Integer> ts = new TreeSet<>();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.add(40);
+        ts.add(50);
+        System.out.println(ts.pollFirst());  //Removes and returns the first (smallest) element. Returns null if the TreeSet is empty.
+        System.out.println(ts.pollLast()); //Removes and returns the last (largest) element. Returns null if the TreeSet is empty. 
+        System.out.println(ts);
+    }   
+}
+
+18.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        TreeSet <Integer> ts = new TreeSet<>();
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.add(40);
+        ts.add(50);
+        System.out.println(ts.descendingSet()); //Returns a reverse-order view of the TreeSet.
+        System.out.println(ts.subSet(10, 30)); //Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default.
+    }   
+}
