@@ -1,0 +1,13 @@
+1. INPUT IN HASHSET(prints in random order(their key valur order)
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc  = new Scanner (System.in);
+        HashSet <Integer> hs = new HashSet<>();
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++)
+        hs.add(sc.nextInt());
+        System.out.println(hs);
+    }
+}
