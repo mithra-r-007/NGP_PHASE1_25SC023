@@ -444,3 +444,16 @@ class Main{
          System.out.println(q.offer(50)); //Inserts an element into the queue. Returns true if the insertion is successful.  
     }     
 }
+
+2.REMOVE
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Queue <Integer> q = new LinkedList<>();
+        q.add(20);
+        q.add(30);
+        q.add(40);
+        System.out.println(q.remove()); //Removes and returns the first element from the queue.
+    }
+}
