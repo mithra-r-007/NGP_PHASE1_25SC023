@@ -1,0 +1,20 @@
+SUM OF N NATURAL NUMBERS USING RECURSION
+
+import java.util.*;
+class Main {
+	static int  display(int n) {
+		if(n==0) 
+		return 0;
+		int res = display(n-1);
+		return n+res;
+
+		
+	}
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int ans = display(n);
+		System.out.println(ans+" ");
+		
+	}
+}
