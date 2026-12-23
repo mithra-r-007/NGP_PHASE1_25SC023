@@ -484,3 +484,96 @@ class Main{
         System.out.println(q.element());  //Returns the first element without removing it. Throws an exception if the queue is empty.
     }
 }
+------------------------------------------------------ARRAY DEQUEUE---------------------------------------------------------------------------
+
+addFirst(e)	Inserts an element at the front
+addLast(e)	Inserts an element at the rear
+offerFirst(e)	Inserts an element at the front
+offerLast(e)	Inserts an element at the rear
+removeFirst()	Removes the first element
+removeLast()	Removes the last element
+pollFirst()	Removes and returns the first element, or null if empty
+pollLast()	Removes and returns the last element, or null if empty
+getFirst()	Returns the first element
+getLast()	Returns the last element
+peekFirst()	Returns the first element, or null if empty
+peekLast()	Returns the last element, or null if empty
+push(e)	Inserts an element at the front (stack operation)
+pop()	Removes the first element
+size()	Returns the number of elements
+isEmpty()	Checks whether the deque is empty
+contains(e)	Checks whether an element is present
+clear()	Removes all elements
+
+PROGRAM
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        ArrayDeque<Integer> dq = new ArrayDeque<>();
+
+        dq.addFirst(10);
+        dq.addLast(20);
+        dq.addFirst(5);
+
+        System.out.println(dq);
+        System.out.println("First: " + dq.peekFirst());
+        System.out.println("Last: " + dq.peekLast());
+
+        dq.removeFirst();
+        dq.removeLast();
+
+        System.out.println(dq);
+        System.out.println("Size: " + dq.size());
+    }
+}
+OUTPUT
+
+[5, 10, 20]
+First: 5
+Last: 20
+[10]
+Size: 1
+--------------------------------------------------------------------------PRIORITY QUEUE--------------------------------------------------------
+Built-in methods
+Method	Description
+add(e)	->   Inserts an element
+offer(e) -> 	Inserts an element
+remove() -> 	Removes and returns the highest-priority element
+remove(e)-> Removes the specified element
+poll()	-> Removes and returns the highest-priority element, or null if empty
+peek()	Returns the highest-priority element without removing it, or null if empty
+element()	Returns the highest-priority element
+size()	Returns the number of elements
+isEmpty()	Checks whether the queue is empty
+contains(e)	Checks whether an element is present
+clear()	Removes all elements
+
+
+PROGRAM
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+        pq.add(30);
+        pq.add(10);
+        pq.add(20);
+        pq.add(5);
+
+        System.out.println("Top: " + pq.peek());
+        System.out.println("Removed: " + pq.poll());
+        System.out.println("Top: " + pq.peek());
+        System.out.println("Size: " + pq.size());
+    }
+}
+
+OUTPUT
+
+Top: 5
+Removed: 5
+Top: 10
+Size: 3
