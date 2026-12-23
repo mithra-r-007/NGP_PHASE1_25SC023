@@ -49,3 +49,38 @@ class Main {
 		System.out.println(ans+" ");
 	}
 }
+
+4.PRODUCT OF N NATURAL NUMBERS
+
+import java.util.*;
+class Main {
+	static int  fun(int n) {
+		if(n==0)
+		return 1;
+		int res = fun(n-1);
+		return n*res;
+	}
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int ans = fun(n);
+		System.out.print(ans+" ");
+	}
+}
+5. PRODUCT OF EACH DIGIT
+
+import java.util.*;
+class Main {
+	static int  fun(int n) {
+		if(n==0)
+		return 1;
+		int res = fun(n/10);
+		return res*(n%10);
+	}
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int ans = fun(n);
+		System.out.print(ans+" ");
+	}
+}
