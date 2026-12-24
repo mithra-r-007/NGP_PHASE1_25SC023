@@ -62,3 +62,30 @@ class Main{
         System.out.print(i+" ");
     }
 }
+
+4.PRINT THE MAX CONSECUTIVE NUMBER OF 0'S 
+
+import java.util.*;
+class Main{
+    static int  mcz(int arr[],int n, int m,int fm){
+        if(n==arr.length)
+        return fm;
+        if(arr[n]==0){
+        m++;
+        if(m>fm)
+        fm=m;
+        }
+        else
+        m=0;
+        return mcz(arr,n+1,m,fm);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int arr [] = new int [n];
+        for(int i=0;i<n;i++)
+        arr[i] = sc.nextInt();
+        int res =mcz(arr,0,0,0);
+        System.out.print(res+" ");
+    }
+}
