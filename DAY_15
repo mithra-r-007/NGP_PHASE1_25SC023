@@ -89,3 +89,25 @@ class Main{
         System.out.print(res+" ");
     }
 }
+
+5.REVERSE THE STRING USING RECURSION
+
+import java.util.*;
+class Main{
+    static void  rev(char arr[],int s, int e){
+        if(s>=e)
+        return;
+        char temp = arr[s];
+        arr[s] = arr[e];
+        arr[e] = temp;
+        rev(arr,s+1,e-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String n = sc.next();
+        char arr[] = n.toCharArray();
+        int e =arr.length-1;
+        rev(arr,0,e);
+        System.out.print(new String (arr));  
+    }
+}
