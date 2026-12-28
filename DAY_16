@@ -428,3 +428,58 @@ class Main
         m.display();
     }
 }
+
+7. REVERSE THE GIVEN NODES(DOUBLY)
+
+import java.util.*;
+class Node{
+    int data ;
+    Node next;
+    Node prev;
+    Node(int d){
+        this.data =d;
+        this.next = null;
+        this.prev = null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail =n;
+        }
+        else{
+            
+            tail.next =n;
+            n.prev = tail;
+            tail =n;
+            
+        }
+    }
+    void display(){
+        if(head == null){
+        System.out.println("LinkedList is empty");
+        return;
+        }
+        else{
+        Node temp = tail;
+        while(temp!=null){
+            System.out.print(temp.data+" ");
+            temp = temp.prev;
+        }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d!=-1){
+            m.insert(d);
+            d = sc.nextInt();
+        }
+        m.display();
+    }
+}
