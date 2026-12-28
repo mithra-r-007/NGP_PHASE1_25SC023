@@ -184,3 +184,65 @@ class Main
         m.count(); 
     }
 }
+
+4.MAXIMUM ELEMENT
+
+import java.util.*;
+class Node {
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next = null;
+    }
+}
+class Main 
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head =n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail =n;
+        }
+    }
+    void max()
+    {
+        int max =0;
+        if(head ==null)
+        {
+            System.out.print("Linked List empty");
+            return;
+        }
+        else
+        {
+            tail=head;
+            while(tail!=null)
+            {
+                if(tail.data > max)
+                max = tail.data;
+                tail = tail.next;
+            }
+            System.out.println("MAXIMUM ELEMENT  : "+ max);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = sc.nextInt();
+        }
+        m.max();
+    }
+}
