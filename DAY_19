@@ -82,3 +82,49 @@ class Main{
     }
         }
 }
+
+2.REVERSE THE STRING USING STACK
+
+import java.util.*;
+class Stack{
+    char arr[];
+    int top;
+    int n;
+    Stack(int size){
+        this.n = size;
+        arr = new char [n];
+        this.top =-1;
+    }
+    void push(char ch)
+    {
+        if(top==n-1){
+        System.out.println("Stack overflow");
+        return;
+        }
+        else{
+            arr[++top] =ch;
+        }
+    }
+    char pop(){
+        if (top==-1){
+            System.out.println("Stack is empty");
+            return '\0';
+        }
+        return arr[top--];
+    }
+    void display(){
+        for(int i=top;i>=0;i--)
+        System.out.print(arr[i] +" ");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String s = sc.nextLine();
+        Stack st = new Stack(s.length());
+        for(int i=0;i<s.length();i++)
+        st.push(s.charAt(i));
+        while(st.top!=-1)
+        System.out.print(st.pop());
+    }
+}
