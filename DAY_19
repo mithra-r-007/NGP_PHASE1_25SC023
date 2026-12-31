@@ -128,3 +128,48 @@ class Main{
         System.out.print(st.pop());
     }
 }
+3.REVERSE THE INTEGER USING STACK
+
+import java.util.*;
+class Stack{
+    int arr[];
+    int top;
+    int n;
+    Stack(int size){
+        this.n = size;
+        arr = new int [n];
+        this.top =-1;
+    }
+    void push(int s)
+    {
+        if(top==n-1){
+        System.out.println("Stack overflow");
+        return;
+        }
+        else{
+            arr[++top] =s;
+        }
+    }
+    int pop(){
+        if (top==-1){
+            System.out.println("Stack is empty");
+            return '\0';
+        }
+        return arr[top--];
+    }
+    void display(){
+        for(int i=top;i>=0;i--)
+        System.out.print(arr[i] +" ");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        String  num  = sc.next();
+        Stack st = new Stack(num.length());
+        for(int i=0; i<num.length(); i++)
+        st.push(num.charAt(i) - '0');
+        while(st.top!=-1)
+        System.out.print(st.pop());
+    }
+}
